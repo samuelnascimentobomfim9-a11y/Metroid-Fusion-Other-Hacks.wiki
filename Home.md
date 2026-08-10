@@ -14,6 +14,7 @@ EU/JP)
 4. Após colocar as roms no lugar correto, clique em “Apply Patch”.
 5. Baixe um emulador de GBA.
 > Windows: Após a instalação, localize o emulador e clique duas vezes nele (no arquivo .exe).
+
 > Mobile: Clique uma vez no apk ou app para abrir
 6. Abra a rom. Se você aplicou o patch corretamente, o jogo deve carregar.
 > Nota: Procure informações de como abrir o arquivo com o desenvolvedor do emulador.
