@@ -35,7 +35,8 @@ _Objetivo (Meta): 1.000_
 ### Last Modified: 10/08/2026
 
 ***
-## Links: [Download](https://www.romhacking.net/hacks/8899/)
+## Links:
+* [Download](https://www.romhacking.net/hacks/8899/)
 ***
 ## Screenshots:
 
