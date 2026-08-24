@@ -55,7 +55,8 @@ This is just a Brazilian Portuguese translation. This translation is not affilia
 Links:
 [Download](https://www.romhacking.net/hacks/9688/)
 ***
-Screenshots:<img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/9a7b400a-ea54-4476-a91c-169f4d43a1af" /> <img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/a453c0cc-aa6e-4ebe-8400-126791d28581" /> <img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/8997d81e-ffe3-427b-b455-09db7be40c38" /> <img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/82eac711-1482-491f-9d23-86e69c87d058" />
+Screenshots:
+<img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/9a7b400a-ea54-4476-a91c-169f4d43a1af" /> <img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/a453c0cc-aa6e-4ebe-8400-126791d28581" /> <img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/8997d81e-ffe3-427b-b455-09db7be40c38" /> <img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/82eac711-1482-491f-9d23-86e69c87d058" />
 ***
 ## Credits:
 Contributor                                Type of contribution    Listed credit
