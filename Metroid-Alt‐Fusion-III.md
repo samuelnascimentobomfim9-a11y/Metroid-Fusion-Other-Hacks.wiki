@@ -2,20 +2,31 @@
 <img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/a42560af-a93c-4cdc-8114-62fdb8c22bc8" />
 
 **Author** [SamuelNB2026](https://www.romhacking.net/community/8751/)
+
 **Game** [Metroid Fusion](https://www.romhacking.net/games/1542/)
+
 **Platform** Game Boy Advance
+
 **Category** Text
+
 **Genre** Action > Platformer
+
 **Version** 1.03.5
+
 **Release Date** 15 April 2026
+
 **Downloads**  95
+
 **Last Modified** 24/08/2026
+
 ***
 ## Description:
 * Note: The version you are seeing is Generation 3, Generation 3!!!
 Generation 2:[ https://www.romhacking.net/hacks/8899/](https://www.romhacking.net/hacks/8899/)
 -----------------------------------------
+
 AetherDust: Use US Fusion rom. I tried my best to finish English translation that use a lot of simple words and phrases. This romhack integrates many elements of Mario Maker just like ALT-FUSION II. Some abilities like hi-jump and space jump have been modified. Please pay attention to text descriptions. This romhack has no sequence-break so please obey the Fusion event. You can check current purpose in pause screen pressing button A.
+
 -----------------------------------------
 Athena Gumball:
 I’m author of ALT-FUSION and perhaps this is my last romhack.
