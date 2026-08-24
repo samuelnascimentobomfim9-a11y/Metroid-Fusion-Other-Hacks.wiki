@@ -30,9 +30,9 @@ There will be some differences compared to the vanilla gameplay, please find out
 ### Genre: Action > Platformer
 ### Version: 2.2
 ### Release Date: 05 March 2025
-### Downloads: 508
+### Downloads: 514
 _Objetivo (Meta): 1.000_
-### Last Modified: 10/08/2026
+### Last Modified: 24/08/2026
 
 ***
 ## Links:
