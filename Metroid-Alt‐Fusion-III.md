@@ -1,5 +1,6 @@
 ### Hack Information
 <img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/a42560af-a93c-4cdc-8114-62fdb8c22bc8" />
+
 **Author** [SamuelNB2026](https://www.romhacking.net/community/8751/)
 **Game** [Metroid Fusion](https://www.romhacking.net/games/1542/)
 **Platform** Game Boy Advance
