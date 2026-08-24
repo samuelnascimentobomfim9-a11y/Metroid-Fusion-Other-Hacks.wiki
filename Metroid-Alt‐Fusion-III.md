@@ -23,11 +23,11 @@
 ## Description:
 * Note: The version you are seeing is Generation 3, Generation 3!!!
 Generation 2:[ https://www.romhacking.net/hacks/8899/](https://www.romhacking.net/hacks/8899/)
------------------------------------------
+=============================
 
 AetherDust: Use US Fusion rom. I tried my best to finish English translation that use a lot of simple words and phrases. This romhack integrates many elements of Mario Maker just like ALT-FUSION II. Some abilities like hi-jump and space jump have been modified. Please pay attention to text descriptions. This romhack has no sequence-break so please obey the Fusion event. You can check current purpose in pause screen pressing button A.
 
------------------------------------------
+=============================
 Athena Gumball:
 I’m author of ALT-FUSION and perhaps this is my last romhack.
 
@@ -42,7 +42,8 @@ Thanks to AetherDust’s assembly, countless ideas that once seemed impossible t
 Due to physical reasons, I’m unable to finish this work and ALT_FUSION III rushed to a hasty end.
 
 I’m poor at English so I can’t release a English translation version. I hope everyone has fun. If fate allows, we’ll meet again
------------------------------------------
+
+=============================
 This is just a Brazilian Portuguese translation. This translation is not affiliated with Athena Gumball. If you have any questions, ask him. - SamuelNB2026
 ***
 ## ROM / ISO Information:
@@ -54,8 +55,7 @@ This is just a Brazilian Portuguese translation. This translation is not affilia
 Links:
 [Download](https://www.romhacking.net/hacks/9688/)
 ***
-Screenshots:
-<img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/9a7b400a-ea54-4476-a91c-169f4d43a1af" /> <img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/a453c0cc-aa6e-4ebe-8400-126791d28581" /> <img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/8997d81e-ffe3-427b-b455-09db7be40c38" /> <img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/82eac711-1482-491f-9d23-86e69c87d058" />
+Screenshots:<img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/9a7b400a-ea54-4476-a91c-169f4d43a1af" /> <img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/a453c0cc-aa6e-4ebe-8400-126791d28581" /> <img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/8997d81e-ffe3-427b-b455-09db7be40c38" /> <img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/82eac711-1482-491f-9d23-86e69c87d058" />
 ***
 ## Credits:
 Contributor                                Type of contribution    Listed credit
