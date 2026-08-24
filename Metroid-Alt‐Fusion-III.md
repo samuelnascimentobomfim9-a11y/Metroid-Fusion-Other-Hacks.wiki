@@ -23,6 +23,7 @@
 ## Description:
 * Note: The version you are seeing is Generation 3, Generation 3!!!
 Generation 2:[ https://www.romhacking.net/hacks/8899/](https://www.romhacking.net/hacks/8899/)
+
 =============================
 
 AetherDust: Use US Fusion rom. I tried my best to finish English translation that use a lot of simple words and phrases. This romhack integrates many elements of Mario Maker just like ALT-FUSION II. Some abilities like hi-jump and space jump have been modified. Please pay attention to text descriptions. This romhack has no sequence-break so please obey the Fusion event. You can check current purpose in pause screen pressing button A.
