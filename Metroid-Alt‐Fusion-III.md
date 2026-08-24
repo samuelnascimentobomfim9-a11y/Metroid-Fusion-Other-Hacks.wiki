@@ -55,7 +55,8 @@ This is just a Brazilian Portuguese translation. This translation is not affilia
 * File/ROM SHA-1: B7DA1B2CA97BEE3AE0EDF7F7D95FE1F72CA71BC1
 * File/ROM CRC32: 30DC8D69
 ***
-Links:
+## Links:
+
 [Download](https://www.romhacking.net/hacks/9688/)
 ***
 Screenshots:
