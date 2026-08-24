@@ -29,6 +29,7 @@ Generation 2:[ https://www.romhacking.net/hacks/8899/](https://www.romhacking.ne
 AetherDust: Use US Fusion rom. I tried my best to finish English translation that use a lot of simple words and phrases. This romhack integrates many elements of Mario Maker just like ALT-FUSION II. Some abilities like hi-jump and space jump have been modified. Please pay attention to text descriptions. This romhack has no sequence-break so please obey the Fusion event. You can check current purpose in pause screen pressing button A.
 
 =============================
+
 Athena Gumball:
 I’m author of ALT-FUSION and perhaps this is my last romhack.
 
@@ -45,6 +46,7 @@ Due to physical reasons, I’m unable to finish this work and ALT_FUSION III rus
 I’m poor at English so I can’t release a English translation version. I hope everyone has fun. If fate allows, we’ll meet again
 
 =============================
+
 This is just a Brazilian Portuguese translation. This translation is not affiliated with Athena Gumball. If you have any questions, ask him. - SamuelNB2026
 ***
 ## ROM / ISO Information:
